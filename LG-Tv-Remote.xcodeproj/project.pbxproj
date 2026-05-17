@@ -10,9 +10,22 @@
 		88FE776E2FB9712700D5460F /* LG-Tv-Remote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "LG-Tv-Remote.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		88FE777D2FB982EE00D5460F /* Exceptions for "LG-Tv-Remote" folder in "LG-Tv-Remote" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 88FE776D2FB9712700D5460F /* LG-Tv-Remote */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		88FE77702FB9712700D5460F /* LG-Tv-Remote */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				88FE777D2FB982EE00D5460F /* Exceptions for "LG-Tv-Remote" folder in "LG-Tv-Remote" target */,
+			);
 			path = "LG-Tv-Remote";
 			sourceTree = "<group>";
 		};
@@ -253,6 +266,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "LG-Tv-Remote/Info.plist";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "Used to find and control your LG TV on your Wi-Fi network.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -284,6 +299,8 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "LG-Tv-Remote/Info.plist";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "Used to find and control your LG TV on your Wi-Fi network.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
